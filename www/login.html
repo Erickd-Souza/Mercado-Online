@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="shortcut icon" href="asset/person login.png" type="image/x-icon">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="dropdown-menu">
+    <div class="titulo">
+      <h1>login</h1>
+    </div>
+    <form class="px-4 py-3">
+      <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" class="form-control" id="Email" placeholder="email@example.com" required>
+      </div>
+      <div class="mb-3">
+        <label for="senha" class="form-label">Senha</label>
+        <input type="password" class="form-control" id="Password" placeholder="Senha" required>
+      </div>
+      <button onclick="logar()">Entrar</button>
+    </form>
+    <h2 class="log">logado</h2>
+    <script src="javascript/login.js"></script>
+</body>
+</html>

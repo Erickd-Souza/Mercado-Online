@@ -1,0 +1,122 @@
+.container-conteudo{
+    margin: 30px;
+    padding: 20px 0px;
+}
+.containerr-dados{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+    max-width: 600px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #0085ff;
+    gap: 5px;
+}
+.roow{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 100%;
+    gap: 10px;
+}
+.campo{
+    display: flex;
+    flex-direction: column;
+    
+}
+.centro{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+}
+.card-pgo{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #0085ff;
+    border-radius: 10px;
+    max-width: 180px;
+    align-items: center;
+    padding: 10px 5px;
+    color: #0084ff;
+    font-size: 12px;
+    gap: 5px;
+    width: 100%;
+    font-weight: bold;
+}
+.card-pgo > p{
+    margin: 0px;
+}
+.card-pgo:hover{
+    background-color: #0084ff3c;
+}
+.container-forma-pgo{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+}
+input{
+    max-width: 100%;
+    border: 1px solid #0085ff;
+    border-radius: 5px;
+    text-indent: 10px;
+}
+select{
+    max-width: 100%;
+    border: 1px solid #0085ff;
+    border-radius: 5px;
+    padding: 3px 10px;
+}
+.find{
+    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+.containerr-popup{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed; 
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%); 
+    z-index: 9999;
+    margin: 0;
+    display: none;
+}
+.popup{
+    display: flex;
+    flex-direction: column; 
+    padding: 20px;
+    background-color: #000000da;
+    border-radius: 10px;
+    margin: 2px 10px;
+    box-shadow: 0px 2px 3px rgba(0, 0, 0, 0.514);
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align:center ;
+}
+.popup > img{
+    width: 100px;
+    height: 100px;
+}
+.popup > h5{
+    padding: 20px;
+}
+.popup > .btn.btn-primary{
+    width: 100%;
+}
+.selected {
+    background-color: #207dd34f;
+}
